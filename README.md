@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # NotaEnd — Compilador de notas e aprovação
 
 ## Instalação no VS Code (Windows)
@@ -57,3 +58,6 @@ se (media >= 6.0) {
 - Interface: Execução, Tokens, AST, TAC e TAC otimizado.
 
 Adapte os exemplos, a ficha, regras e integrantes antes de entregar. O aviso sobre pesos deve ser acrescentado se o grupo representar pesos das avaliações na linguagem.
+=======
+# NodeEnd
+>>>>>>> 35176ee4161692c96ca693a2878c04127299d284
