@@ -1,63 +1,62 @@
-<<<<<<< HEAD
-# NotaEnd — Compilador de notas e aprovação
+Grupo Felipe do Amaral Silva RA:2431886 Felipe Gomes RA:2428920 João Manuel Ferreia Simões Ra:2389103 Prdro Augusto Alves Romano Ra:2317875
+# NotaEnd — Compilador de Notas Escolares
 
-## Instalação no VS Code (Windows)
+## 1. Sobre o Projeto
 
-Abra a pasta no VS Code e no terminal execute:
+O **NotaEnd** é um projeto acadêmico desenvolvido para a disciplina de Compiladores, do curso de Ciência da Computação.
 
-```powershell
-py -m venv .venv
-.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
-```
+O objetivo é desenvolver uma linguagem de programação própria para o gerenciamento de notas escolares, permitindo registrar notas de alunos, calcular médias e verificar situações de aprovação ou reprovação.
 
-Se a ativação do ambiente for bloqueada pelo PowerShell:
-```powershell
-.venv\Scripts\python.exe -m pip install -r requirements.txt
-.venv\Scripts\python.exe main.py
-```
+O projeto demonstra, na prática, as principais etapas de desenvolvimento de um compilador.
 
-## Executar
-```powershell
-python main.py
-```
+## 2. Objetivos
 
-## Testar
-```powershell
-python -m unittest -v
-```
+- Desenvolver uma linguagem de programação própria.
+- Permitir a entrada de dados dos alunos.
+- Registrar notas de avaliações.
+- Calcular a média dos alunos.
+- Identificar alunos aprovados ou reprovados.
+- Realizar análise léxica, sintática e semântica.
+- Gerar código intermediário.
+- Executar instruções em uma máquina virtual.
 
-## Interface ipywidgets
-Instale a extensão Jupyter no VS Code, abra um notebook `.ipynb` e execute:
-```python
-from interface import *
-```
+## 3. Funcionalidades
 
-## Exemplo de programa NotaEnd
-```text
-decimal n1 = 8.0;
-decimal n2 = 7.0;
-decimal media = (n1 + n2) / 2;
-lancar "Algoritmos", media;
-se (media >= 6.0) {
-    aprovar "Algoritmos";
-} senao {
-    agendar_exame "Algoritmos", media;
-}
-```
+- Entrada do nome do aluno.
+- Inserção das notas das avaliações.
+- Validação de notas entre 0 e 10.
+- Cálculo automático da média.
+- Verificação de aprovação e reprovação.
+- Exibição dos resultados.
+- Testes das funcionalidades do compilador.
 
-## Fases
-- Léxico: scanner e tabela de tokens.
-- Sintático: gramática Lark LALR.
-- AST: nós dataclass e visualização textual.
-- Semântico: escopo de bloco, tipos, variáveis e faixa de notas.
-- TAC: temporários, rótulos, desvios e instruções do domínio.
-- Otimização: dobra de constantes, identidades algébricas e remoção de salto redundante.
-- Máquina virtual: execução de TAC, estatísticas, divisão por zero e limite de instruções.
-- Testes: 15 testes automatizados.
-- Interface: Execução, Tokens, AST, TAC e TAC otimizado.
+## 4. Tecnologias Utilizadas
 
-Adapte os exemplos, a ficha, regras e integrantes antes de entregar. O aviso sobre pesos deve ser acrescentado se o grupo representar pesos das avaliações na linguagem.
-=======
-# NodeEnd
->>>>>>> 35176ee4161692c96ca693a2878c04127299d284
+- **Python:** desenvolvimento do compilador.
+- **Lark:** análise léxica e sintática.
+- **Jupyter Notebook:** execução e testes.
+- **ipywidgets:** criação de campos interativos.
+- **VS Code:** ambiente de desenvolvimento.
+
+## 5. Etapas do Compilador
+
+O NotaEnd é organizado nas seguintes etapas:
+
+1. **Análise Léxica:** identifica os tokens da linguagem.
+2. **Análise Sintática:** verifica se os comandos seguem a gramática definida.
+3. **Análise Semântica:** verifica regras e condições do programa.
+4. **Árvore Sintática (AST):** representa a estrutura do código.
+5. **Código Intermediário (TAC):** transforma as instruções em uma representação intermediária.
+6. **Otimização:** busca melhorar as instruções geradas.
+7. **Máquina Virtual:** executa o código intermediário.
+
+<img width="1394" height="791" alt="image" src="https://github.com/user-attachments/assets/f7c1b8cf-cefd-4285-bb4e-43b6befcb395" />
+
+<img width="1468" height="290" alt="image" src="https://github.com/user-attachments/assets/7320fec1-51e5-40bf-b8d9-ffcd350a6ed0" />
+
+<img width="735" height="286" alt="image" src="https://github.com/user-attachments/assets/ccb8f41b-785b-4169-bd1c-361de5ac4f38" />
+
+
+**Disciplina:** Compiladores
+
+**Projeto:** NotaEnd — Compilador de Notas Escolares
